@@ -1,0 +1,13 @@
+{
+  "itemGroup.createdeepdive": "Example Mod Tab",
+  "block.createdeepdive.example_block": "Example Block",
+  "item.createdeepdive.example_item": "Example Item",
+
+  "createdeepdive.configuration.title": "Create Deep Dive Configs",
+  "createdeepdive.configuration.section.createdeepdive.common.toml": "Create Deep Dive Configs",
+  "createdeepdive.configuration.section.createdeepdive.common.toml.title": "Create Deep Dive Configs",
+  "createdeepdive.configuration.items": "Item List",
+  "createdeepdive.configuration.logDirtBlock": "Log Dirt Block",
+  "createdeepdive.configuration.magicNumberIntroduction": "Magic Number Text",
+  "createdeepdive.configuration.magicNumber": "Magic Number"
+}

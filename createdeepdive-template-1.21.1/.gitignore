@@ -1,0 +1,49 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+runs
+run-data
+# Gradle
+.gradle/
+build/
+run/
+runs/
+.gradle-cache/
+
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Minecraft
+*.jar
+*.jar.*
+logs/
+crash-reports/
+saves/
+config/
+options.txt
+usercache.json
+usernamecache.json
+
+repo
